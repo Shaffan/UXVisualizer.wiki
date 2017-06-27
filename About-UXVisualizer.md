@@ -1,3 +1,3 @@
 The aim of this project is to develop a web-based tool which allows researchers and practitioners alike to visualize usability research data in the form of a simple graph.
 
-One of the key features of the tool is that it includes a new metric which uses a confusion matrix technique to determine the relative effectiveness of a system, the details of which may be found in the white paper: Understand System's Relative Effectiveness Using Adapted Confusion Matrix (Jiang, N & Haibin, L, 2013)
+One of the key features of the tool is that it includes a new metric which more accurately indicates the effectiveness of a system, the details of which may be found in the white paper: Understand System's Relative Effectiveness Using Adapted Confusion Matrix (Jiang, N & Haibin, L, 2013)
