@@ -1,4 +1,4 @@
-# Success/Error rate example
+## Success/Error rate example
 
 ![Success/Error rate example data](http://i.imgur.com/jbk6UUo.png)
 
