@@ -1,1 +1,1 @@
-![Success/Error rate example](http://imgur.com/jbk6UUo)
+![Success/Error rate example](http://i.imgur.com/jbk6UUo.png)
