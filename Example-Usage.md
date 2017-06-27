@@ -4,4 +4,5 @@
 
 Using the data format pictured above, the following graph will be generated:
 
-![Success/Error rate example plot](http://i.imgur.com/i35pyv0.png)
+![Success/Error rate example plot](http://i.imgur.com/pa4T121.png)
+
