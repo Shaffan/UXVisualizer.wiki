@@ -4,6 +4,7 @@
 ![Completion time example data in editor](http://i.imgur.com/703eIOb.png)
 ![Completion time example plot](http://i.imgur.com/IwKw3WB.png)
 
+---
 ### Success/Error rate
 
 ![Success/Error rate example data](http://i.imgur.com/mBudq50.png)
