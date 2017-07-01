@@ -1,4 +1,5 @@
-1. [Success/Error rate](#successerror-rate)
+1.[Completion time](#completion-time)
+2.[Success/Error rate](#successerror-rate)
 
 ## Completion time
 
