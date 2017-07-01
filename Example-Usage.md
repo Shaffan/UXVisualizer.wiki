@@ -1,5 +1,7 @@
-1.[Completion time](#completion-time)
-2.[Success/Error rate](#successerror-rate)
+1. [Completion time](#completion-time)
+2. [Success/Error rate](#successerror-rate)
+3. [Average errors](#average-errors)
+4. [Confusion matrix](#confusion-matrix)
 
 ## Completion time
 
