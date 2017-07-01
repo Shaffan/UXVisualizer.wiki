@@ -1,3 +1,5 @@
+1. [Success/Error rate](#success/error-rate)
+
 ## Completion time
 
 ![Completion time example data](http://i.imgur.com/3EuH33V.png)
