@@ -1,4 +1,4 @@
-### Completion time
+## Completion time
 
 ![Completion time example data](http://i.imgur.com/3EuH33V.png)
 ![Completion time example data in editor](http://i.imgur.com/703eIOb.png)
@@ -6,7 +6,7 @@
 
 ---
 
-### Success/Error rate
+## Success/Error rate
 
 ![Success/Error rate example data](http://i.imgur.com/mBudq50.png)
 
