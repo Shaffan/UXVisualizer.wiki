@@ -25,3 +25,9 @@ Using the data format pictured above, the following graph will be generated:
 ![Success/Error rate example plot](http://i.imgur.com/5FEcF5o.png)
 
 ---
+## Average errors
+
+
+![Average errors example data](http://i.imgur.com/3TISnVS.png)
+![Average errors example data in editor](http://imgur.com/a/HfHXT)
+![Average errors example plot](http://imgur.com/a/utqBE)
