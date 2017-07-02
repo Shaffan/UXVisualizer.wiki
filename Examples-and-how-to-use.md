@@ -63,7 +63,7 @@
 ### Example data:
 ![confusion matrix example data1](http://i.imgur.com/JmBnrIB.png)
 ### How it looks in the editor:
-![confusion matrix editor1](http://i.imgur.com/Pt5MwZs.png)
+![confusion matrix editor1](http://i.imgur.com/buFGPDU.png)
 ### Graph generated from this data:
 ![confusion matrix example plot 1](http://i.imgur.com/hjyGlJp.png)
 
