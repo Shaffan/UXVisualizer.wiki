@@ -2,6 +2,7 @@
 2. [Success/Error rate](#successerror-rate)
 3. [Average errors](#average-errors)
 4. [Confusion matrix](#confusion-matrix)
+5. [Downloading the graph](#downloading-the-graph)
 
 ## Completion time
 
@@ -55,3 +56,15 @@
 ### Graph generated from this data:
 
 ![Average errors example plot](http://i.imgur.com/g8TJ3pS.png)
+
+---
+## Downloading the graph
+
+1. Click the ![camera icon](http://i.imgur.com/e8dDvWq.png) icon in the graph controls:
+
+![camera icon click](http://i.imgur.com/3bPUnLY.png)
+
+2. Save the image through your browser:
+
+![save image](http://i.imgur.com/xQPat3K.png)
+
