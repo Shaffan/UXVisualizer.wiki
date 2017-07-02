@@ -33,10 +33,12 @@
 
 ![Success/Error rate example plot](http://i.imgur.com/5FEcF5o.png)
 
-## You can also submit individual data in the following format:
+## Note: you can also submit individual data in the following format:
 
 ![Success/Error rate example data2](http://i.imgur.com/cNskiUp.png)
-![Editor2](http://i.imgur.com/YyYMJVi.png)
+
+### Which generates the following graph:
+ 
 ![Success/Error rate example plot2](http://i.imgur.com/Qn2PyRX.png)
 
 ---
@@ -50,6 +52,6 @@
 
 ![Average errors example data in editor](http://i.imgur.com/tCBph6Z.png)
 
-###Graph generated from this data:
+### Graph generated from this data:
 
 ![Average errors example plot](http://i.imgur.com/g8TJ3pS.png)
