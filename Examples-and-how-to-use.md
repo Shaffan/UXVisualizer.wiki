@@ -9,7 +9,8 @@
 ### Example data:
 
 ![Completion time example data](http://i.imgur.com/3EuH33V.png)
-Note that, for the completion time graph, the tool is able to interpret and differentiate between seconds and minutes based on words and letters (m/s) used in the data. 
+
+Note that, for the completion time graph, the tool is able to interpret and differentiate between seconds and minutes based on words and letters (m/s) used in the data. If it fails to understand the letters it disregards them and assumes the accompanying numbers are seconds.
 
 ### How it looks in the editor:
 
