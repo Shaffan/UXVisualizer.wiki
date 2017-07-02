@@ -58,6 +58,16 @@
 ![Average errors example plot](http://i.imgur.com/g8TJ3pS.png)
 
 ---
+## Confusion matrix
+
+### Example data:
+![confusion matrix example data1](http://i.imgur.com/JmBnrIB.png)
+### How it looks in the editor:
+![confusion matrix editor1](http://i.imgur.com/Pt5MwZs.png)
+### Graph generated from this data:
+![confusion matrix example plot 1](http://i.imgur.com/hjyGlJp.png)
+
+---
 ## Downloading the graph
 
 ### 1. Click the ![camera icon](http://i.imgur.com/e8dDvWq.png) icon in the graph controls:
