@@ -5,29 +5,35 @@
 
 ## Completion time
 
-Example data:
+### Example data:
+
 ![Completion time example data](http://i.imgur.com/3EuH33V.png)
 
-How it looks in the editor:
+### How it looks in the editor:
+
 ![Completion time example data in editor](http://i.imgur.com/703eIOb.png)
 
-Graph generated from this data:
+### Graph generated from this data:
+
 ![Completion time example plot](http://i.imgur.com/IwKw3WB.png)
 
 ---
 
 ## Success/Error rate
 
-Example data:
+### Example data:
+
 ![Success/Error rate example data](http://i.imgur.com/mBudq50.png)
 
-How it looks in the editor:
+### How it looks in the editor:
+
 ![Editor](http://i.imgur.com/kNznmCD.png)
 
-Graph generated from this data:
+### Graph generated from this data:
+
 ![Success/Error rate example plot](http://i.imgur.com/5FEcF5o.png)
 
-You can also submit individual data in the following format:
+## You can also submit individual data in the following format:
 
 ![Success/Error rate example data2](http://i.imgur.com/cNskiUp.png)
 ![Editor2](http://i.imgur.com/YyYMJVi.png)
@@ -36,11 +42,14 @@ You can also submit individual data in the following format:
 ---
 ## Average errors
 
-Example data:
+### Example data:
+
 ![Average errors example data](http://i.imgur.com/3TISnVS.png)
 
-How it looks in the editor:
+### How it looks in the editor:
+
 ![Average errors example data in editor](http://i.imgur.com/tCBph6Z.png)
-Graph generated from this data:
+
+###Graph generated from this data:
 
 ![Average errors example plot](http://i.imgur.com/g8TJ3pS.png)
