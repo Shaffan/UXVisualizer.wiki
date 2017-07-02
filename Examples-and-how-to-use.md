@@ -60,11 +60,11 @@
 ---
 ## Downloading the graph
 
-1. Click the ![camera icon](http://i.imgur.com/e8dDvWq.png) icon in the graph controls:
+### 1. Click the ![camera icon](http://i.imgur.com/e8dDvWq.png) icon in the graph controls:
 
 ![camera icon click](http://i.imgur.com/3bPUnLY.png)
 
-2. Save the image through your browser:
+### 2. Save the image through your browser:
 
 ![save image](http://i.imgur.com/xQPat3K.png)
 
