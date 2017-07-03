@@ -18,7 +18,7 @@ Note that, for the completion time graph, the tool is able to interpret and diff
 
 ### Graph generated from this data:
 
-![Completion time example plot](http://i.imgur.com/IwKw3WB.png)
+![Completion time example plot](http://i.imgur.com/bbjH4am.png)
 
 ---
 
