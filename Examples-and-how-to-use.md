@@ -6,6 +6,11 @@
 
 ### Traditional metrics
 
+![traditional-metrics-data-format](http://i.imgur.com/EHNLy5F.png)
+
+The above data has been formatted for use with graphs in the traditional metrics section, with the exception of the Success/Error Rate Comparison graph, which is discussed below.
+
+Note that the order of the data has no bearing on the outcome, so long as data is labelled consistently.
 
 ### Confusion matrix
 
