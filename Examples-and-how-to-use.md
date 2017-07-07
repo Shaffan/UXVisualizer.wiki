@@ -1,5 +1,6 @@
 1. [Data format](#data-format)
-2. [Downloading the graph](#downloading-the-graph)
+2. [General information](#general-information)
+3. [Downloading the graph](#downloading-the-graph)
 
 ## Data format
 
