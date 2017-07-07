@@ -27,7 +27,7 @@ This graph is a utility graph which allows for comparison between multiple tasks
 
 The above data illustrates the format to adopt when using graphs in the confusion matrix section.
 
-Note that although some cells contain data which is disregarded in graph calculations, the format should still be strictly adhered to. In other words, the cells themselves must not be omitted.
+Note that although some cells contain data which is disregarded in graph calculations, the format should still be strictly adhered to. In other words, the cell configuration should be followed exactly.
 
 ## General information
 
