@@ -24,7 +24,7 @@ Note that although some cells contain data which is disregarded, the format shou
 
 ### Completion time
 
-Note that, for the completion time graph, the tool is able to interpret and differentiate between seconds and minutes based on words and letters (m/s) used in the data. If it fails to understand the letters it disregards them and assumes the accompanying numbers are seconds.
+The completion time graph features the ability to interpret and differentiate between seconds and minutes based on words and letters (E.g. m, s, mins, sec, minutes, seconds) used in the data. If it fails to understand the letters it disregards them and defaults to seconds.
 
 
 ---
