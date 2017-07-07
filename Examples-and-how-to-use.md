@@ -14,6 +14,12 @@ Note that the order of the data has no bearing on the outcome, so long as data i
 
 ### Confusion matrix
 
+![confusion-matrix-data-format](http://i.imgur.com/uFGL98r.png)
+
+The above data has been formatted for use with graphs in the confusion matrix section.
+
+Note that although some cells contain data which is disregarded, the format should still be strictly adhered to. In other words, the cells themselves must not be omitted.
+
 ## General information
 
 ### Completion time
