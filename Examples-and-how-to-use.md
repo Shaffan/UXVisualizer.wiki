@@ -3,6 +3,13 @@
 
 ## Data format
 
+### Traditional metrics
+
+
+### Confusion matrix
+
+## General information
+
 ### Completion time
 
 Note that, for the completion time graph, the tool is able to interpret and differentiate between seconds and minutes based on words and letters (m/s) used in the data. If it fails to understand the letters it disregards them and assumes the accompanying numbers are seconds.
