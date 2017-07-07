@@ -1,27 +1,26 @@
-1. [Completion time](#completion-time)
-2. [Success/Error rate](#successerror-rate)
-3. [Average errors](#average-errors)
-4. [Confusion matrix](#confusion-matrix)
-5. [Downloading the graph](#downloading-the-graph)
+1. [Data format](#data-format)
+2. [Downloading the graph](#downloading-the-graph)
 
-## Completion time
+## Data format
+
+### Completion time
 
 Note that, for the completion time graph, the tool is able to interpret and differentiate between seconds and minutes based on words and letters (m/s) used in the data. If it fails to understand the letters it disregards them and assumes the accompanying numbers are seconds.
 
 
 ---
 
-## Success/Error rate
+### Success/Error rate
 
 
 ---
 
-## Average errors
+### Average errors
 
 
 ---
 
-## Confusion matrix
+### Confusion matrix
 
 
 ---
